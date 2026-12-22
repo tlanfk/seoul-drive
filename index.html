@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="description" content="서울 도심과 한강을 달리는 주행 시뮬레이터">
+<meta name="robots" content="noindex">
+<title>서울주행</title>
+<style>html,body{margin:0;height:100%;background:#07090b;overflow:hidden}#c{display:block;width:100vw;height:100vh}.fade{position:fixed;inset:0;background:#07090b;opacity:0;transition:opacity .25s;pointer-events:none}.fade.on{opacity:1}</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui"></div>
+<script>
+self.PACK_WEB={"audio":[["data/audio.38b34569a4.bin",3982147]],"car_gaon":[["data/car_gaon.96a0c385b4.bin",6050692]],"far":[["data/far.5c52fcc563.bin",4661930]],"geo":[["data/geo1.1a7187e06e.bin",12582912],["data/geo2.8fb027e31b.bin",3705548]],"img":[["data/img1.d8a05abd43.bin",12582912],["data/img2.e9f3c49738.bin",1154902]],"people":[["data/people.99866c9e60.bin",4404367]],"sky":[["data/sky.38eb75ddf7.bin",7194999]],"tex":[["data/tex1.1f4c210bf2.bin",12582912],["data/tex2.dc53e529d9.bin",12582912],["data/tex3.9fa9d9a3b8.bin",12582912],["data/tex4.656724cb30.bin",3018857]],"traffic":[["data/traffic.c0ec7bd700.bin",4751088]]};
+(() => {
+  const say = t => { document.body.style.cssText = 'display:grid;place-items:center;padding:0 8vw;text-align:center;color:#fff;font:600 18px/1.7 sans-serif;word-break:keep-all;text-wrap:balance'; document.body.textContent = t; };
+  if (/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || /Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1) return say('컴퓨터에서 하는 게임입니다. 이 주소를 컴퓨터의 크롬이나 엣지에서 열어 주세요.');
+  const s = document.createElement('script'); s.src = 'game.9f33b73865.js'; s.onerror = () => say('불러오지 못했습니다. 새로고침해 주세요.'); document.body.append(s);
+})();
+</script>
+</body>
+</html>
