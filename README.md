@@ -5,16 +5,16 @@
 **https://tlanfk.github.io/seoul-drive/**
 
 - 컴퓨터의 크롬이나 엣지에서 연다. 처음 열 때 약 107MB를 받는다.
-- 차는 CUPRA 콘셉트, Polestar 콘셉트, 가온 35T 세 대다.
+- 차는 CUPRA 컨셉, Polestar 컨셉, 가온 35T 세 대다.
 - 키보드와 마우스, 게임패드, 로지텍 G29 휠로 운전한다. 키는 게임 안 설정에서 바꾼다.
 - 신호와 차로를 지키면 어항에 물이 차고, 어기면 빠진다.
 - '온라인'을 누르면 빈자리가 있는 방에 바로 들어간다. 친구끼리는 방을 만들고 주소를 복사해 보낸다. 한 방에서 세 명까지 같이 달린다.
 
-## 콘셉트카 디자인
+## 컨셉카 디자인
 
-CUPRA 콘셉트와 Polestar 콘셉트의 디자인 © [cardesign_sambae](https://www.instagram.com/cardesign_sambae/). 허락 없이 복제·수정·재배포할 수 없다.
+CUPRA 컨셉과 Polestar 컨셉의 디자인 © [cardesign_sambae](https://www.instagram.com/cardesign_sambae/). 허락 없이 복제·수정·재배포할 수 없다.
 
-CUPRA, Polestar와 관계없는 비공식 콘셉트 디자인이다.
+CUPRA, Polestar와 관계없는 비공식 컨셉 디자인이다.
 
 ## 출처
 
